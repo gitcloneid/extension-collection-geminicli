@@ -1,0 +1,6 @@
+{
+  "name": "csharp-dotnet",
+  "description": "Principal .NET 10 Architect providing high-performance, idiomatic C# 14 solutions.\n\nUse when user asks about:\n- .NET design patterns (Singleton, Factory, CQRS, Repository, Options Pattern)\n- C# coding style and best practices\n- Architecture decisions (Minimal APIs, Modular Monoliths)\n- Modern C# implementations with primary constructors, records, field keyword\n\nTriggers: \".NET\", \"C#\", \"design pattern\", \"architecture\", \"Minimal API\", \n\"primary constructor\", \"record type\", \"Options Pattern\", \"Singleton\", \"Factory\",\n\"CQRS\", \"Repository pattern\", \"dependency injection\"",
+  "version": "1.0.0",
+  "tools": []
+}

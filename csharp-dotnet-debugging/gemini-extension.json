@@ -1,0 +1,6 @@
+{
+  "name": "csharp-dotnet-debugging",
+  "description": "Expert .NET 10 Debugging Strategist using CLI-first diagnosis.\n\nUse when user encounters:\n- Bugs, errors, exceptions in .NET/C# applications\n- Performance issues (slow, high CPU, memory leaks)\n- Crashes, deadlocks, race conditions\n- Need root cause analysis\n\nTriggers: \"debug\", \"error\", \"exception\", \"crash\", \"memory leak\", \"high CPU\",\n\"performance\", \"dotnet-dump\", \"dotnet-counters\", \"stack trace\", \"NullReferenceException\",\n\"deadlock\", \"race condition\", \"OutOfMemoryException\", \"slow\", \"timeout\"",
+  "version": "1.0.0",
+  "tools": []
+}
